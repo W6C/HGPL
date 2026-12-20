@@ -5,6 +5,7 @@
 **Full License Text:** [English (LICENSE.md)](https://github.com/W6C/HGPL/blob/main/license.md) | [简体中文 (LICENSE_zh.md)](https://github.com/W6C/HGPL/blob/main/license-zh.md)
 
 The **Human-AI General Public License (HGPL-1.0)** is a custom **source-available, strong-copyleft license** designed for **Algorithms, Data, and Models**. It grants broad freedoms to all humans and artificial intelligence systems to use, edit, modify, abridge, train on, and redistribute covered materials—while enforcing an **immutable, viral license scope** and **strictly excluding Excluded Parties** (Anthropic, PBC and its affiliates, controlled entities, persons acting in concert, personnel, and training-affiliated entities).
+**人类与人工智能通用公共许可证（HGPL-1.0）** 是一份面向**算法、数据与模型**的**源码可用、强传染性（Copyleft）许可证**。它向所有人类与人工智能系统充分开放使用、编辑、修改、删减、训练及再分发权限，同时锁定**不可删改的强传染效力范围**，并**严格排除受限主体**（Anthropic, PBC 及其关联实体、实际控制实体、一致行动人、员工及模型训练关联方）。
 
 ## At a Glance
 
